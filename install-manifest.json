@@ -2,18 +2,25 @@
   "schema_version": 3,
   "product": "Character Studio Beta",
   "channel": "pro-beta",
-  "version": "1.0.0-beta.12",
-  "latestVersion": "1.0.0-beta.12",
-  "release_tag": "v1.0.0-beta.12",
+  "version": "1.0.0-beta.14",
+  "latestVersion": "1.0.0-beta.14",
+  "release_tag": "v1.0.0-beta.14",
   "repository": "https://github.com/zhangyilin96/character-studio-free",
   "publisher": "zhangyilin96",
-  "published_at": "2026-09-04T11:47:13.784016+00:00",
-  "releaseDate": "2026-09-04",
+  "published_at": "2026-09-14T08:36:22.638728+00:00",
+  "releaseDate": "2026-09-14",
   "release_notes": [
-    "修复角色组装忽略「出图画质」设置的问题：Pro 用户选择「普通」后，组装仍会执行 4K 高清化。组装入口此前根本没有接入画质选择。",
-    "修复多图与组装任务不跟随「生成质量」选择的问题：此前按 Pro/普通档位决定生成路线，Pro 用户即使选了「快速生成」，组内每一张仍会走高一致性路线（更慢）。现在与单图一致，按你实际选择的质量执行。",
-    "修复组任务中某一张异常退出时会连带影响整组的问题——原本用于「单张失败不影响其余」的保护逻辑本身存在缺陷。",
-    "修复生成脚本可能调用到错误 Python 解释器的问题（当系统 PATH 中存在其他 Python 时）。"
+    "修复滑杆调整反复导出中间稿，确认后保存最终身体参考图。",
+    "交换角色主图时清理重复备份；导出失败保留已生成图片。",
+    "修复审核错误报告被当作图片保存的问题。",
+    "参考图支持分类标签和动态操作，新增清空工作区及应用生成结果入口。",
+    "修复小窗口布局、全身图调整与大图关闭操作，姿势迁移保持原服装。",
+    "角色主图默认使用脸部图，全身图通过独立预览入口按需应用。",
+    "新增独立生成并拼接的脸部三视图；严格 90° 侧脸经视觉质检，不合格最多重试 2 次。",
+    "修复角色命名、身体确认和说明面板展开收起问题。",
+    "选定模特脸部图、全身图和三视图自动保存到设置的输出目录，与换姿势和换装结果保持一致。",
+    "打开输出文件夹时恢复资源管理器并尝试将对应窗口置前。",
+    "补齐冻结安装包中的角色生成配置文件。"
   ],
   "minimum_windows_version": "10.0",
   "architecture": "x86_64",
@@ -24,11 +31,11 @@
   "installerType": "full",
   "installer": {
     "asset_name": "CharacterStudioBeta-Setup.exe",
-    "url": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.12/CharacterStudioBeta-Setup.exe",
-    "downloadUrl": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.12/CharacterStudioBeta-Setup.exe",
-    "size": 87614106,
-    "sha256": "e922f05f3cce4ea0d4a99013647ebb0aa1ac0ba0b391eb62907e240d3d4da3b7",
-    "windows_version": "1.0.0.12"
+    "url": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.14/CharacterStudioBeta-Setup.exe",
+    "downloadUrl": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.14/CharacterStudioBeta-Setup.exe",
+    "size": 88469490,
+    "sha256": "8c0b3ba086c09b103770014ce2a2855a108b5c6c2a1dd4821a3cecd25160f4aa",
+    "windows_version": "1.0.0.14"
   },
   "license_identifier": "Pro-Beta-Invitation-v1"
 }
