@@ -2,14 +2,16 @@
   "schema_version": 3,
   "product": "Character Studio Beta",
   "channel": "pro-beta",
-  "version": "1.0.0-beta.44",
-  "latestVersion": "1.0.0-beta.44",
-  "release_tag": "v1.0.0-beta.44",
+  "version": "1.0.0-beta.45",
+  "latestVersion": "1.0.0-beta.45",
+  "release_tag": "v1.0.0-beta.45",
   "repository": "https://github.com/zhangyilin96/character-studio-free",
   "publisher": "zhangyilin96",
-  "published_at": "2026-12-25T07:14:12.055551+00:00",
-  "releaseDate": "2026-12-25",
+  "published_at": "2026-12-29T02:31:25.257553+00:00",
+  "releaseDate": "2026-12-29",
   "release_notes": [
+    "邀请码改成一人一码：直接整串粘贴即可，大小写、空格、横杠都不影响；再兑换一个新码会在剩余次数上累加。",
+    "升级不影响已经解锁的 Pro 和剩余次数。",
     "精选候选改成韩系、日系、中式 9 种整脸，每张随机带一个记忆点（痣、眼镜、猫眼眼线、红唇等），同一批不再长得都差不多。",
     "快速候选（女）的写法改短，出图更偏精致好看的美妆人像。",
     "换姿势不再穿回旧的确认全身图那身衣服：衣服、丝袜、鞋和光脚都以当前角色图为准，确认过的全身图只用来参考身材比例。",
@@ -128,11 +130,11 @@
   "installerType": "full",
   "installer": {
     "asset_name": "CharacterStudioBeta-Setup.exe",
-    "url": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.44/CharacterStudioBeta-Setup.exe",
-    "downloadUrl": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.44/CharacterStudioBeta-Setup.exe",
-    "size": 278093653,
-    "sha256": "725ca466be4ec52d43ae179feea2f8d20ff78899ec03511762b4f2c62daa12c5",
-    "windows_version": "1.0.0.44"
+    "url": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.45/CharacterStudioBeta-Setup.exe",
+    "downloadUrl": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.45/CharacterStudioBeta-Setup.exe",
+    "size": 278116080,
+    "sha256": "341a1ab168d5bf4f706f3bd01d049d578f8789b44d001594aa7998d476ff768a",
+    "windows_version": "1.0.0.45"
   },
   "license_identifier": "Pro-Beta-Invitation-v1"
 }
