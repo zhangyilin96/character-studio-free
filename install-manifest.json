@@ -2,14 +2,21 @@
   "schema_version": 3,
   "product": "Character Studio Beta",
   "channel": "pro-beta",
-  "version": "1.0.0-beta.45",
-  "latestVersion": "1.0.0-beta.45",
-  "release_tag": "v1.0.0-beta.45",
+  "version": "1.0.0-beta.47",
+  "latestVersion": "1.0.0-beta.47",
+  "release_tag": "v1.0.0-beta.47",
   "repository": "https://github.com/zhangyilin96/character-studio-free",
   "publisher": "zhangyilin96",
-  "published_at": "2026-12-29T02:31:25.257553+00:00",
-  "releaseDate": "2026-12-29",
+  "published_at": "2026-12-31T07:01:07.677038+00:00",
+  "releaseDate": "2026-12-31",
   "release_notes": [
+    "精选候选大幅扩充：女性 55 种脸，新增男性精选 12 种，脸型、妆容、发型拉开差别，同一批更不容易撞脸。",
+    "全身图站姿更自然：女性双腿自然收拢，不再总是双脚分开；男性与胯同宽。三视图跟着确认过的全身图站。",
+    "脸部精修和脸部三视图：去掉鼻尖、额头、人中上的圈纹；胡茬、笑纹、疤会保留，不再把成熟男性修年轻。",
+    "换装后腿变短：调过身材的角色换装时按你调好的比例出图，短了会自动拉回。",
+    "切换「全身图 / 脸部三视图」不再卡住：换新图后第一次切换以前要等 5–10 秒。",
+    "全身超分：去掉膝盖、裙子上的横向或方块接缝，深色花纹布料不再有一块偏糊。",
+    "确认过的全身图会存进资产文件夹，角色舞台里确认的以前漏存。",
     "邀请码改成一人一码：直接整串粘贴即可，大小写、空格、横杠都不影响；再兑换一个新码会在剩余次数上累加。",
     "升级不影响已经解锁的 Pro 和剩余次数。",
     "精选候选改成韩系、日系、中式 9 种整脸，每张随机带一个记忆点（痣、眼镜、猫眼眼线、红唇等），同一批不再长得都差不多。",
@@ -130,11 +137,11 @@
   "installerType": "full",
   "installer": {
     "asset_name": "CharacterStudioBeta-Setup.exe",
-    "url": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.45/CharacterStudioBeta-Setup.exe",
-    "downloadUrl": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.45/CharacterStudioBeta-Setup.exe",
-    "size": 278116080,
-    "sha256": "341a1ab168d5bf4f706f3bd01d049d578f8789b44d001594aa7998d476ff768a",
-    "windows_version": "1.0.0.45"
+    "url": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.47/CharacterStudioBeta-Setup.exe",
+    "downloadUrl": "https://github.com/zhangyilin96/character-studio-free/releases/download/v1.0.0-beta.47/CharacterStudioBeta-Setup.exe",
+    "size": 278291233,
+    "sha256": "73b127ebf2de6669235abea49c0e3d5ea6b342b165b09aa350a122b8855fca68",
+    "windows_version": "1.0.0.47"
   },
   "license_identifier": "Pro-Beta-Invitation-v1"
 }
